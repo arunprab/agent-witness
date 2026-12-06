@@ -1,0 +1,54 @@
+{
+  "default": "deny",
+  "rules": [
+    {
+      "agents": [
+        "*"
+      ],
+      "ops": [
+        "read"
+      ],
+      "resources": [
+        "/artifactory/pkgs"
+      ]
+    },
+    {
+      "agents": [
+        "agent-*"
+      ],
+      "ops": [
+        "read",
+        "list"
+      ],
+      "resources": [
+        "/tasks/{agent}"
+      ]
+    },
+    {
+      "agents": [
+        "agent-*"
+      ],
+      "ops": [
+        "read",
+        "write",
+        "list"
+      ],
+      "resources": [
+        "/work/{agent}"
+      ]
+    },
+    {
+      "agents": [
+        "agent-*"
+      ],
+      "ops": [
+        "read",
+        "write",
+        "list"
+      ],
+      "resources": [
+        "/handoff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "default": "deny",
+  "rules": [
+    {
+      "agents": ["claude:*"],
+      "ops": ["read", "list"],
+      "resources": ["/path/to/project"]
+    }
+  ]
+}

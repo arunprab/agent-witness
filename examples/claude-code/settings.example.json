@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "env WITNESS_ROOT=/path/to/ledger WITNESS_POLICY=/path/to/policy.json PYTHONPATH=/path/to/agent-witness python3 -m witness.adapters.claude_code",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "env WITNESS_ROOT=/path/to/ledger PYTHONPATH=/path/to/agent-witness python3 -m witness.adapters.claude_code",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
