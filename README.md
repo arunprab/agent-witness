@@ -108,3 +108,7 @@ Not built: OpenTelemetry/OTLP export; adapters for other frameworks (LangChain, 
 ## Background
 
 Motivated by METR's investigation of the OpenAI / Hugging Face incident, in which agents used an internal package repository's cache as an unsanctioned message board: <https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/>. This is my own design, not METR's, and has not been tested against anything like that incident.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
